@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Batch 5 | MIDC SDC Pune</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: white;
+            line-height: 1.6;
+        }
+
+        nav {
+            background: #020617;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        nav h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 15px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 90px 20px;
+            background: linear-gradient(135deg, #0f172a, #164e63);
+        }
+
+        .hero h1 {
+            font-size: clamp(35px, 6vw, 55px);
+            color: #38bdf8;
+        }
+
+        .hero h2 {
+            font-size: 25px;
+            margin: 10px 0;
+        }
+
+        .hero p {
+            color: #cbd5e1;
+            margin: 10px 0;
+        }
+
+        .button {
+            display: inline-block;
+            background: #38bdf8;
+            color: #020617;
+            padding: 12px 28px;
+            margin-top: 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 55px 8%;
+        }
+
+        .heading {
+            text-align: center;
+            font-size: 30px;
+            color: #38bdf8;
+            margin-bottom: 30px;
+        }
+
+        .about {
+            text-align: center;
+            max-width: 850px;
+            margin: auto;
+            color: #cbd5e1;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 25px;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            border-color: #38bdf8;
+            box-shadow: 0 0 20px #38bdf822;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #cbd5e1;
+        }
+
+        .icon {
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        .details {
+            background: #020617;
+        }
+
+        .details .card {
+            text-align: center;
+        }
+
+        .future {
+            text-align: center;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #1e293b;
+            border: 1px solid #38bdf8;
+            padding: 10px 20px;
+            margin: 8px;
+            border-radius: 25px;
+        }
+
+        .trainer {
+            text-align: center;
+            background: #1e293b;
+            border-radius: 12px;
+            padding: 35px;
+        }
+
+        footer {
+            background: #020617;
+            text-align: center;
+            padding: 30px 20px;
+            color: #94a3b8;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <nav>
+        <h2>☁ Cloud B5</h2>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+
+    <header class="hero" id="home">
+
+        <h1>Welcome to Cloud Batch 5</h1>
+
+        <h2>Cloud Application Developer</h2>
+
+        <p>MIDC Skill Development Centre, Pune</p>
+
+        <p>Our Journey Started on 15 October 2026</p>
+
+        <p>Learn. Build. Deploy. Innovate.</p>
+
+        <a href="#skills" class="button">
+            Explore Our Learning Journey
+        </a>
+
+    </header>
+
+    <!-- About Section -->
+
+    <section id="about">
+
+        <h2 class="heading">About Our Batch</h2>
+
+        <p class="about">
+            We are students of Cloud Application Developer
+            Batch 5 at MIDC Skill Development Centre, Pune.
+            Our training focuses on cloud computing,
+            Linux administration, networking, AWS services,
+            application deployment and DevOps technologies.
+            We learn through hands-on practicals and
+            real-world technical projects.
+        </p>
+
+    </section>
+
+    <!-- Batch Information -->
+
+    <section class="details">
+
+        <h2 class="heading">Batch Information</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <h3>15 October 2026</h3>
+                <p>Joining Date</p>
+            </div>
+
+            <div class="card">
+                <h3>15 January 2027</h3>
+                <p>Scheduled Completion Date</p>
+            </div>
+
+            <div class="card">
+                <h3>SSC/Q8303</h3>
+                <p>Qualification Code</p>
+            </div>
+
+            <div class="card">
+                <h3>NSQF Level 5</h3>
+                <p>Qualification Level</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Skills Section -->
+
+    <section id="skills">
+
+        <h2 class="heading">What We Have Learned</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <div class="icon">🌐</div>
+                <h3>Networking</h3>
+                <p>IP addresses, DNS, DHCP, OSI Model,
+                   TCP/IP, ports and network fundamentals.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🐧</div>
+                <h3>Linux</h3>
+                <p>Linux commands, file management,
+                   permissions, processes and services.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">☁️</div>
+                <h3>Cloud Computing</h3>
+                <p>IaaS, PaaS, SaaS, cloud deployment
+                   models and cloud fundamentals.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🖥️</div>
+                <h3>Amazon EC2</h3>
+                <p>Creating virtual servers using Ubuntu
+                   and Windows Server operating systems.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🔗</div>
+                <h3>Amazon VPC</h3>
+                <p>Virtual networks, subnets, route tables
+                   and security groups.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">📦</div>
+                <h3>Amazon S3</h3>
+                <p>Understanding buckets, objects
+                   and cloud storage.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🗄️</div>
+                <h3>Cloud Databases</h3>
+                <p>Introduction to Amazon RDS,
+                   DynamoDB, SQL and NoSQL databases.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">📊</div>
+                <h3>Application Monitoring</h3>
+                <p>System metrics, log analysis,
+                   anomaly detection and troubleshooting.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Projects Section -->
+
+    <section id="projects">
+
+        <h2 class="heading">Our Practical Projects</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <div class="icon">💻</div>
+                <h3>Project 01</h3>
+                <h4>Windows Website Hosting</h4>
+                <p>Hosting a static website on AWS EC2
+                   using Windows Server and IIS.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🐧</div>
+                <h3>Project 02</h3>
+                <h4>Linux Website Hosting</h4>
+                <p>Hosting a website on Ubuntu EC2
+                   using Apache2 and Linux CLI.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🔍</div>
+                <h3>Project 03</h3>
+                <h4>Linux Log Analysis</h4>
+                <p>Analyzing system logs, monitoring
+                   resources and troubleshooting services.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🚀</div>
+                <h3>Project 04</h3>
+                <h4>Cloud Batch Website</h4>
+                <p>Deploying this responsive website
+                   on AWS cloud infrastructure.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Upcoming Technologies -->
+
+    <section class="future">
+
+        <h2 class="heading">What We Will Learn Next</h2>
+
+        <span class="tag">CloudWatch</span>
+        <span class="tag">Prometheus</span>
+        <span class="tag">Grafana</span>
+        <span class="tag">Git</span>
+        <span class="tag">GitHub</span>
+        <span class="tag">Docker</span>
+        <span class="tag">Jenkins</span>
+        <span class="tag">Terraform</span>
+        <span class="tag">Ansible</span>
+        <span class="tag">Kubernetes</span>
+        <span class="tag">CI/CD</span>
+        <span class="tag">DevSecOps</span>
+
+    </section>
+
+    <!-- Student Information -->
+
+    <section>
+
+        <h2 class="heading">Website Developer</h2>
+
+        <div class="trainer">
+
+            <!-- Replace with your own details -->
+
+            <h2>Your Name</h2>
+
+            <p>BCA Student</p>
+
+            <p>Your College Name</p>
+
+            <p>Aspiring Cloud & DevOps Engineer</p>
+
+            <p>Cloud Application Developer – Batch 5</p>
+
+        </div>
+
+    </section>
+
+    <!-- Trainer Section -->
+
+    <section>
+
+        <h2 class="heading">Our Trainer</h2>
+
+        <div class="trainer">
+
+            <h2>Fatebahadur Nandwanshi</h2>
+
+            <p>Senior Executive – Operations</p>
+
+            <p>Cloud Application Developer Trainer</p>
+
+            <p>MIDC Skill Development Centre, Pune</p>
+
+        </div>
+
+    </section>
+
+    <!-- Footer Section -->
+
+    <footer>
+
+        <h3>Cloud Batch 5 | MIDC SDC Pune</h3>
+
+        <p>Don't Just Use the Cloud. Learn to Build It.</p>
+
+        <br>
+
+        <p>© 2026 Cloud Batch 5. All Rights Reserved.</p>
+
+        <p>Designed and Deployed by Your Name on AWS EC2.</p>
+
+    </footer>
+
+</body>
+</html>
